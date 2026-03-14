@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Academy | Maîtrisez le futur</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; color: #333; }
+        header { background: #1a2a6c; color: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .hero { background: linear-gradient(rgba(26,42,108,0.8), rgba(26,42,108,0.8)), url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3') center/cover; height: 400px; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .btn { background: #00d2ff; color: white; padding: 10px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+        .courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 50px 5%; }
+        .card { border: 1px solid #ddd; border-radius: 8px; overflow: hidden; transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .card-content { padding: 15px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Digital Academy</h1>
+    <nav>
+        <a href="#" style="color:white; margin-left:20px; text-decoration:none;">Cours</a>
+        <a href="#" style="color:white; margin-left:20px; text-decoration:none;">Connexion</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Devenez un expert du numérique</h2>
+    <p>Des formations certifiantes adaptées au marché de 2026.</p>
+    <a href="#" class="btn">Découvrir nos cours</a>
+</section>
+
+<section class="courses">
+    <div class="card">
+        <div class="card-content">
+            <h3>Masterclass IA</h3>
+            <p>Apprenez à maîtriser les outils génératifs pour booster votre productivité.</p>
+            <strong>10 $</strong>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-content">
+            <h3>Marketing Digital</h3>
+            <p>Stratégies avancées pour les réseaux sociaux et le SEO.</p>
+            <strong>14 $</strong>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-content">
+            <h3>Développement Web</h3>
+            <p>Apprenez HTML, CSS et React de zéro.</p>
+            <strong>2O $</strong>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
